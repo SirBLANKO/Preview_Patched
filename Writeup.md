@@ -22,9 +22,9 @@
 
 **Observed behavior before the patch:**
 
-![Before patch screenshot 1](after-1.png)
+![Before patch screenshot 1](before-1.png)
 
-![Before patch screenshot 2](ADD_SCREENSHOT_URL_HERE)
+![Before patch screenshot 2](before-2.png)
 
 Before the patch, the public URL produced a normal card. Submitting `http://localhost:3000/internal` produced a card with status 200 that showed the internal desk note and its release code.
 
@@ -150,9 +150,9 @@ The patched version checks the URL before the server fetches it. It parses the U
 
 **Observed behavior after the patch:**
 
-![After patch screenshot 1](ADD_SCREENSHOT_URL_HERE)
+![After patch screenshot 1](after-1.png)
 
-![After patch screenshot 2](ADD_SCREENSHOT_URL_HERE)
+![After patch screenshot 2](after-2.png)
 
 After the patch, submitting `http://localhost:3000/internal` shows "That URL points to a private or internal address." and no card is created. Public URLs like `https://example.com` still produce a normal preview card.
 
