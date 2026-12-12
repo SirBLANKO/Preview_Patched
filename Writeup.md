@@ -192,7 +192,7 @@ file:///etc/passwd
 
 ## Hosted testing
 
-ADD_NOTES_FROM_TESTING_THE_HOSTED_SITE_HERE
+On the hosted patched site (https://preview-patched-7br5.onrender.com), submitting `http://localhost:3000/internal` no longer returns the internal desk note. Instead the site shows "That URL points to a private or internal address." and creates no card. Other internal addresses such as `127.0.0.1`, `[::1]` and `169.254.169.254` are blocked the same way. Public URLs like `https://example.com` still produce normal preview cards.
 
 ## Normal functionality checks:
 
