@@ -194,7 +194,7 @@ file:///etc/passwd
 
 On the patched site, submitting `http://localhost:3000/internal` no longer returns the internal desk note. Instead the site shows "That URL points to a private or internal address." and creates no card. Other internal addresses such as `127.0.0.1`, `[::1]` and `169.254.169.254` are blocked the same way. Public URLs like `https://example.com` still produce normal preview cards.
 
-## Normal functionality checks:
+## Normal functionality tests:
 
 | Test | Actual result |
 |---|---|
