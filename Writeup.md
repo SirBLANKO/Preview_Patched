@@ -22,7 +22,7 @@
 
 **Observed behavior before the patch:**
 
-![Before patch screenshot 1](ADD_SCREENSHOT_URL_HERE)
+![Before patch screenshot 1](after-1.png)
 
 ![Before patch screenshot 2](ADD_SCREENSHOT_URL_HERE)
 
