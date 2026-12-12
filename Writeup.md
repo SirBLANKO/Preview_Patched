@@ -8,7 +8,7 @@
 - A visitor with no account can make the Preview server read pages that are only meant to be reached from inside the server, such as the `/internal` desk note with release code PREVIEW-4418.
 - The same request can be pointed at other internal services on the server's network or at a cloud metadata address like `169.254.169.254`.
 
-**Live Demo:** ADD_YOUR_HOSTED_URL_HERE
+**Live Demo:** https://preview-patched-7br5.onrender.com
 
 ## Steps to reproduce:
 
